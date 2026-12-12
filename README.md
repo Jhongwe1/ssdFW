@@ -8,8 +8,13 @@ Each project lives in its own repository, named for what it is. This page links 
 | Repository | What it is | Status |
 |---|---|---|
 | [nandseq-p](https://github.com/Jhongwe1/nandseq-p) | A programmable protocol sequencer ASIC for Tiny Tapeout (IHP 130 nm, 8×4 tiles). Small deterministic cores ("lanes") run programs loaded by a host to drive serial protocols and NAND-flash interface timing. | In progress |
+| [keel-ssd](https://github.com/Jhongwe1/keel-ssd) | SSD firmware in C11 (FTL and power-loss recovery), built to be tested by deterministic simulation: many simulated power cuts, each reproducible from a seed. Now: a NAND model with its tests and fuzz target, sanitizer CI, and the NVMe contract tools. The FTL and recovery come next. | In progress |
 
-Repositories that will be linked here when they go public: an SSD firmware written from scratch in C11 (NVMe front end, FTL, sudden-power-off recovery), and a dataset of NVMe atomic-write declarations.
+A repository that will be linked here when it goes public: a dataset of NVMe atomic-write declarations.
+
+## Writing
+
+- [How Linux 7.x reads your SSD's atomic-write limit, and how to check yours](blog/2026-12-linux-7-nvme-atomic-writes.md) (December 2026)
 
 ## Upstream contributions
 
